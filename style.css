@@ -1,0 +1,50 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NO:wght@100..400&family=Playwrite+US+Trad+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightpink;
+}
+.n1{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+}
+.n1 h1{
+    position: relative;
+    top: 30px;
+    left: 60px;
+    font-family: "Playwrite NO", cursive;
+}
+.n1 a{
+   position: relative;
+   top: 40px;
+   right: 40px;
+   padding: 20px;
+   text-decoration: none;
+}
+.content{
+    height: 400px;
+    width: 100%;
+    position: relative;
+    top: 100px;
+}
+.content div{
+    position: absolute;
+    top: 90px;
+    left: 300px;
+    width: 470px;
+    font-size: 30px;
+    font-family: "Playwrite NO", cursive;
+}
+.content div img{
+    height: 256px;
+    width: 259px;
+    position: relative;
+    left: 120px;
+    top: -150px;
+}
